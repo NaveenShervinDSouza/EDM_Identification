@@ -1,0 +1,8 @@
+﻿16:26:54             Trace  -------> Log File Created
+16:26:54             Trace  -------> Checking for files in C:\Users\rpabot13.ETIHAD\Documents\UiPath\emd_identification\Data\Input\ Path
+16:26:54             Trace  -------> Deleting the files in from C:\Users\rpabot13.ETIHAD\Documents\UiPath\emd_identification\Data\Input\ Path
+16:27:12             Trace  -------> Getting the input file from the Neo BCP folder RPABOT12 mail box
+16:35:46             Trace  -------> Navigating to the cryptic Window
+16:35:55             Trace  -------> Typing command to retrieve the passengers
+16:36:29             Trace  -------> Typing command to retrieve the passengers
+16:36:51             Trace  -------> Typing command to retrieve the passengers

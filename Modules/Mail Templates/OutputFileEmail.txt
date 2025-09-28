@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{font-family: Segoe UI, Arial, sans-serif;
+  font-size: 15px;}
+</style>
+</head>
+<body>
+
+Dear Team,<br><br>
+
+It's the Digital RPA BOT sending this message. <br>The BOT has identified the following PNRs with paid EMDs for seat/s;<br> however, 
+Etihad cannot fulfill the commitment due to an unforeseen situation. <br>
+
+
+<br><br>
+Please verify the eligibility before initiating the refund.
+<br>{2}<br>
+
+
+Process Start Time : {3}<br>
+Process End Time  : {4}<br>
+
+<br><br> 
+
+Thanks,<br>
+<div style="color:#BD8B13">Digital RPA BOT</div><br>
+**<i>To report an issue please send an email to </i><a href="mailto:askRPAsupport@Etihad.ae">askRPAsupport@Etihad.ae</a>
+</body>
+</html>

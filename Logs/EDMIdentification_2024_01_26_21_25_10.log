@@ -1,0 +1,4 @@
+﻿21:25:10             Trace  -------> Log File Created
+21:25:10             Trace  -------> Checking for files in C:\Users\EYPShetty\Documents\UiPath\emd_identification\Data\Input\ Path
+21:25:10             Trace  -------> Deleting the files in from C:\Users\EYPShetty\Documents\UiPath\emd_identification\Data\Input\ Path
+21:25:27             Trace  -------> Getting the input file from the Neo BCP folder RPABOT12 mail box

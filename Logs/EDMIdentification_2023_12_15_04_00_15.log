@@ -1,0 +1,367 @@
+﻿04:00:16             Trace  -------> Log File Created
+04:00:16             Trace  -------> Checking for files in C:\Users\rpabot13.ETIHAD\.nuget\packages\EDM_Identification\1.0.2\lib\net45\Data\Input\ Path
+04:00:16             Trace  -------> Deleting the files in from C:\Users\rpabot13.ETIHAD\.nuget\packages\EDM_Identification\1.0.2\lib\net45\Data\Input\ Path
+04:00:33             Trace  -------> Getting the input file from the Neo BCP folder RPABOT12 mail box
+04:02:29             Trace  -------> Navigating to the cryptic Window
+04:02:38             Trace  -------> Typing command to retrieve the passengers
+04:02:49             Trace  -------> Typing command to retrieve the passengers
+04:03:00             Trace  -------> Typing command to retrieve the booking
+04:03:08             Trace  -------> Typing command to retrieve the Seat numbers
+04:03:17             Trace  -------> Typing command to retrieve fare segment
+04:03:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:03:34             Trace  -------> Typing command to retrieve the Service Characteristics
+04:03:43             Trace  -------> Typing command to retrieve the Service Characteristics
+04:03:52             Trace  -------> Typing command to retrieve the Service Characteristics
+04:04:00             Trace  -------> Typing command to retrieve the Service Characteristics
+04:04:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:04:17             Trace  -------> Typing command to retrieve the Service Characteristics
+04:04:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:04:35             Trace  -------> Typing command to retrieve the booking
+04:04:43             Trace  -------> Typing command to retrieve the Seat numbers
+04:04:52             Trace  -------> Typing command to retrieve fare segment
+04:05:01             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:18             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:27             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:35             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:44             Trace  -------> Typing command to retrieve the Service Characteristics
+04:05:53             Trace  -------> Typing command to retrieve the Service Characteristics
+04:06:01             Trace  -------> Typing command to retrieve the Service Characteristics
+04:06:11             Trace  -------> Typing command to retrieve the passengers
+04:06:30             Trace  -------> Typing command to retrieve the booking
+04:06:38             Trace  -------> Typing command to retrieve the Seat numbers
+04:06:47             Trace  -------> Typing command to retrieve fare segment
+04:06:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:22             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:30             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:39             Trace  -------> Typing command to retrieve the Service Characteristics
+04:07:48             Trace  -------> Typing command to retrieve the booking
+04:07:56             Trace  -------> Typing command to retrieve the Seat numbers
+04:08:05             Trace  -------> Typing command to retrieve fare segment
+04:08:14             Trace  -------> Typing command to retrieve the Service Characteristics
+04:08:22             Trace  -------> Typing command to retrieve the Service Characteristics
+04:08:31             Trace  -------> Typing command to retrieve the Service Characteristics
+04:08:40             Trace  -------> Typing command to retrieve the Service Characteristics
+04:08:48             Trace  -------> Typing command to retrieve the Service Characteristics
+04:08:57             Trace  -------> Typing command to retrieve the Service Characteristics
+04:09:05             Trace  -------> Typing command to retrieve the booking
+04:09:14             Trace  -------> Typing command to retrieve the Seat numbers
+04:09:32             Trace  -------> Typing command to retrieve fare segment
+04:09:40             Trace  -------> Typing command to retrieve the Service Characteristics
+04:09:49             Trace  -------> Typing command to retrieve the Service Characteristics
+04:09:58             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:06             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:15             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:24             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:32             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:41             Trace  -------> Typing command to retrieve the Service Characteristics
+04:10:49             Trace  -------> Typing command to retrieve the booking
+04:10:58             Trace  -------> Typing command to retrieve the Seat numbers
+04:11:15             Trace  -------> Typing command to retrieve fare segment
+04:11:24             Trace  -------> Typing command to retrieve the Service Characteristics
+04:11:33             Trace  -------> Typing command to retrieve the Service Characteristics
+04:11:41             Trace  -------> Typing command to retrieve the Service Characteristics
+04:11:50             Trace  -------> Typing command to retrieve the Service Characteristics
+04:11:58             Trace  -------> Typing command to retrieve the Service Characteristics
+04:12:07             Trace  -------> Typing command to retrieve the Service Characteristics
+04:12:16             Trace  -------> Typing command to retrieve the Service Characteristics
+04:12:24             Trace  -------> Typing command to retrieve the Service Characteristics
+04:12:33             Trace  -------> Typing command to retrieve the booking
+04:12:41             Trace  -------> Typing command to retrieve the Seat numbers
+04:12:59             Trace  -------> Typing command to retrieve fare segment
+04:13:07             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:16             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:25             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:33             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:42             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:51             Trace  -------> Typing command to retrieve the Service Characteristics
+04:13:59             Trace  -------> Typing command to retrieve the Service Characteristics
+04:14:08             Trace  -------> Typing command to retrieve the Service Characteristics
+04:14:16             Trace  -------> Typing command to retrieve the booking
+04:14:25             Trace  -------> Typing command to retrieve the Seat numbers
+04:14:43             Trace  -------> Typing command to retrieve fare segment
+04:14:51             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:00             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:17             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:35             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:43             Trace  -------> Typing command to retrieve the Service Characteristics
+04:15:52             Trace  -------> Typing command to retrieve the Service Characteristics
+04:16:01             Trace  -------> Typing command to retrieve the passengers
+04:16:11             Trace  -------> Typing command to retrieve the booking
+04:16:20             Trace  -------> Typing command to retrieve the Seat numbers
+04:16:28             Trace  -------> Typing command to retrieve fare segment
+04:16:37             Trace  -------> Typing command to retrieve the Service Characteristics
+04:16:46             Trace  -------> Typing command to retrieve the Service Characteristics
+04:16:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:17:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:17:12             Trace  -------> Typing command to retrieve the Service Characteristics
+04:17:20             Trace  -------> Typing command to retrieve the Service Characteristics
+04:17:29             Trace  -------> Typing command to retrieve the booking
+04:17:38             Trace  -------> Typing command to retrieve the Seat numbers
+04:17:47             Trace  -------> Typing command to retrieve fare segment
+04:17:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:18:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:18:12             Trace  -------> Typing command to retrieve the Service Characteristics
+04:18:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:18:30             Trace  -------> Typing command to retrieve the booking
+04:18:38             Trace  -------> Typing command to retrieve the Seat numbers
+04:18:47             Trace  -------> Typing command to retrieve fare segment
+04:18:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:19:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:19:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:19:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:19:31             Trace  -------> Typing command to retrieve the passengers
+04:19:41             Trace  -------> Typing command to retrieve the booking
+04:19:50             Trace  -------> Typing command to retrieve the Seat numbers
+04:19:58             Trace  -------> Typing command to retrieve fare segment
+04:20:07             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:16             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:24             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:33             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:42             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:50             Trace  -------> Typing command to retrieve the Service Characteristics
+04:20:59             Trace  -------> Typing command to retrieve the Service Characteristics
+04:21:08             Trace  -------> Typing command to retrieve the booking
+04:21:16             Trace  -------> Typing command to retrieve the Seat numbers
+04:21:25             Trace  -------> Typing command to retrieve fare segment
+04:21:33             Trace  -------> Typing command to retrieve the Service Characteristics
+04:21:43             Trace  -------> Typing command to retrieve the passengers
+04:21:53             Trace  -------> Typing command to retrieve the booking
+04:22:01             Trace  -------> Typing command to retrieve the Seat numbers
+04:22:10             Trace  -------> Typing command to retrieve fare segment
+04:22:18             Trace  -------> Typing command to retrieve the Service Characteristics
+04:22:27             Trace  -------> Typing command to retrieve the Service Characteristics
+04:22:36             Trace  -------> Typing command to retrieve the Service Characteristics
+04:22:45             Trace  -------> Typing command to retrieve the passengers
+04:22:56             Trace  -------> Typing command to retrieve the passengers
+04:23:06             Trace  -------> Typing command to retrieve the booking
+04:23:15             Trace  -------> Typing command to retrieve the Seat numbers
+04:23:23             Trace  -------> Typing command to retrieve fare segment
+04:23:32             Trace  -------> Typing command to retrieve the Service Characteristics
+04:23:41             Trace  -------> Typing command to retrieve the Service Characteristics
+04:23:49             Trace  -------> Typing command to retrieve the Service Characteristics
+04:23:58             Trace  -------> Typing command to retrieve the Service Characteristics
+04:24:07             Trace  -------> Typing command to retrieve the Service Characteristics
+04:24:16             Trace  -------> Typing command to retrieve the passengers
+04:24:36             Trace  -------> Typing command to retrieve the booking
+04:24:44             Trace  -------> Typing command to retrieve the Seat numbers
+04:25:10             Trace  -------> Typing command to retrieve fare segment
+04:25:19             Trace  -------> Typing command to retrieve the Service Characteristics
+04:25:28             Trace  -------> Typing command to retrieve the Service Characteristics
+04:25:36             Trace  -------> Typing command to retrieve the Service Characteristics
+04:25:45             Trace  -------> Typing command to retrieve the Service Characteristics
+04:25:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:26:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:26:11             Trace  -------> Typing command to retrieve the booking
+04:26:20             Trace  -------> Typing command to retrieve the Seat numbers
+04:26:28             Trace  -------> Typing command to retrieve fare segment
+04:26:37             Trace  -------> Typing command to retrieve the Service Characteristics
+04:26:45             Trace  -------> Typing command to retrieve the Service Characteristics
+04:26:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:27:02             Trace  -------> Typing command to retrieve the Service Characteristics
+04:27:11             Trace  -------> Typing command to retrieve the booking
+04:27:20             Trace  -------> Typing command to retrieve the Seat numbers
+04:27:46             Trace  -------> Typing command to retrieve fare segment
+04:27:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:11             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:20             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:29             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:28:46             Trace  -------> Typing command to retrieve the booking
+04:28:55             Trace  -------> Typing command to retrieve the Seat numbers
+04:29:21             Trace  -------> Typing command to retrieve fare segment
+04:29:29             Trace  -------> Typing command to retrieve the Service Characteristics
+04:29:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:29:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:29:56             Trace  -------> Typing command to retrieve the Service Characteristics
+04:30:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:30:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:30:22             Trace  -------> Typing command to retrieve the booking
+04:30:30             Trace  -------> Typing command to retrieve the Seat numbers
+04:30:56             Trace  -------> Typing command to retrieve fare segment
+04:31:05             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:22             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:31             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:39             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:48             Trace  -------> Typing command to retrieve the Service Characteristics
+04:31:57             Trace  -------> Typing command to retrieve the passengers
+04:32:08             Trace  -------> Typing command to retrieve the passengers
+04:32:27             Trace  -------> Typing command to retrieve the booking
+04:32:36             Trace  -------> Typing command to retrieve the Seat numbers
+04:32:45             Trace  -------> Typing command to retrieve fare segment
+04:32:53             Trace  -------> Typing command to retrieve the Service Characteristics
+04:33:02             Trace  -------> Typing command to retrieve the Service Characteristics
+04:33:10             Trace  -------> Typing command to retrieve the Service Characteristics
+04:33:19             Trace  -------> Typing command to retrieve the Service Characteristics
+04:33:28             Trace  -------> Typing command to retrieve the booking
+04:33:36             Trace  -------> Typing command to retrieve the Seat numbers
+04:33:45             Trace  -------> Typing command to retrieve fare segment
+04:33:53             Trace  -------> Typing command to retrieve the Service Characteristics
+04:34:02             Trace  -------> Typing command to retrieve the Service Characteristics
+04:34:11             Trace  -------> Typing command to retrieve the Service Characteristics
+04:34:19             Trace  -------> Typing command to retrieve the Service Characteristics
+04:34:28             Trace  -------> Typing command to retrieve the booking
+04:34:37             Trace  -------> Typing command to retrieve the Seat numbers
+04:34:45             Trace  -------> Typing command to retrieve fare segment
+04:34:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:35:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:35:11             Trace  -------> Typing command to retrieve the Service Characteristics
+04:35:21             Trace  -------> Typing command to retrieve the passengers
+04:35:31             Trace  -------> Typing command to retrieve the booking
+04:35:40             Trace  -------> Typing command to retrieve the Seat numbers
+04:35:48             Trace  -------> Typing command to retrieve fare segment
+04:35:57             Trace  -------> Typing command to retrieve the Service Characteristics
+04:36:06             Trace  -------> Typing command to retrieve the Service Characteristics
+04:36:14             Trace  -------> Typing command to retrieve the booking
+04:36:23             Trace  -------> Typing command to retrieve the Seat numbers
+04:36:31             Trace  -------> Typing command to retrieve fare segment
+04:36:40             Trace  -------> Typing command to retrieve the Service Characteristics
+04:36:49             Trace  -------> Typing command to retrieve the booking
+04:36:57             Trace  -------> Typing command to retrieve the Seat numbers
+04:37:06             Trace  -------> Typing command to retrieve fare segment
+04:37:14             Trace  -------> Typing command to retrieve the Service Characteristics
+04:37:23             Trace  -------> Typing command to retrieve the Service Characteristics
+04:37:32             Trace  -------> Typing command to retrieve the passengers
+04:37:44             Trace  -------> Typing command to retrieve the passengers
+04:38:03             Trace  -------> Typing command to retrieve the booking
+04:38:11             Trace  -------> Typing command to retrieve the Seat numbers
+04:38:20             Trace  -------> Typing command to retrieve fare segment
+04:38:28             Trace  -------> Typing command to retrieve the Service Characteristics
+04:38:37             Trace  -------> Typing command to retrieve the Service Characteristics
+04:38:46             Trace  -------> Typing command to retrieve the Service Characteristics
+04:38:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:39:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:39:12             Trace  -------> Typing command to retrieve the Service Characteristics
+04:39:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:39:29             Trace  -------> Typing command to retrieve the booking
+04:39:38             Trace  -------> Typing command to retrieve the Seat numbers
+04:39:47             Trace  -------> Typing command to retrieve fare segment
+04:39:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:12             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:30             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:40:56             Trace  -------> Typing command to retrieve the booking
+04:41:04             Trace  -------> Typing command to retrieve the Seat numbers
+04:41:13             Trace  -------> Typing command to retrieve fare segment
+04:41:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:41:30             Trace  -------> Typing command to retrieve the Service Characteristics
+04:41:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:41:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:41:56             Trace  -------> Typing command to retrieve the Service Characteristics
+04:42:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:42:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:42:22             Trace  -------> Typing command to retrieve the booking
+04:42:30             Trace  -------> Typing command to retrieve the Seat numbers
+04:42:39             Trace  -------> Typing command to retrieve fare segment
+04:42:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:42:56             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:05             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:22             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:31             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:39             Trace  -------> Typing command to retrieve the Service Characteristics
+04:43:48             Trace  -------> Typing command to retrieve the booking
+04:43:56             Trace  -------> Typing command to retrieve the Seat numbers
+04:44:05             Trace  -------> Typing command to retrieve fare segment
+04:44:14             Trace  -------> Typing command to retrieve the Service Characteristics
+04:44:23             Trace  -------> Typing command to retrieve the Service Characteristics
+04:44:31             Trace  -------> Typing command to retrieve the Service Characteristics
+04:44:40             Trace  -------> Typing command to retrieve the Service Characteristics
+04:44:49             Trace  -------> Typing command to retrieve the passengers
+04:45:00             Trace  -------> Typing command to retrieve the booking
+04:45:08             Trace  -------> Typing command to retrieve the Seat numbers
+04:45:17             Trace  -------> Typing command to retrieve fare segment
+04:45:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:45:34             Trace  -------> Typing command to retrieve the Service Characteristics
+04:45:43             Trace  -------> Typing command to retrieve the Service Characteristics
+04:45:52             Trace  -------> Typing command to retrieve the Service Characteristics
+04:46:00             Trace  -------> Typing command to retrieve the Service Characteristics
+04:46:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:46:17             Trace  -------> Typing command to retrieve the Service Characteristics
+04:46:26             Trace  -------> Typing command to retrieve the booking
+04:46:35             Trace  -------> Typing command to retrieve the Seat numbers
+04:46:43             Trace  -------> Typing command to retrieve fare segment
+04:46:52             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:00             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:18             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:35             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:43             Trace  -------> Typing command to retrieve the Service Characteristics
+04:47:53             Trace  -------> Typing command to retrieve the passengers
+04:48:04             Trace  -------> Typing command to retrieve the passengers
+04:48:15             Trace  -------> Typing command to retrieve the passengers
+04:48:42             Trace  -------> Typing command to retrieve the booking
+04:48:51             Trace  -------> Typing command to retrieve the Seat numbers
+04:49:00             Trace  -------> Typing command to retrieve fare segment
+04:49:08             Trace  -------> Typing command to retrieve the Service Characteristics
+04:49:17             Trace  -------> Typing command to retrieve the Service Characteristics
+04:49:25             Trace  -------> Typing command to retrieve the Service Characteristics
+04:49:34             Trace  -------> Typing command to retrieve the Service Characteristics
+04:49:43             Trace  -------> Typing command to retrieve the booking
+04:49:51             Trace  -------> Typing command to retrieve the Seat numbers
+04:50:00             Trace  -------> Typing command to retrieve fare segment
+04:50:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:50:17             Trace  -------> Typing command to retrieve the Service Characteristics
+04:50:26             Trace  -------> Typing command to retrieve the Service Characteristics
+04:50:35             Trace  -------> Typing command to retrieve the Service Characteristics
+04:50:43             Trace  -------> Typing command to retrieve the booking
+04:50:52             Trace  -------> Typing command to retrieve the Seat numbers
+04:51:01             Trace  -------> Typing command to retrieve fare segment
+04:51:09             Trace  -------> Typing command to retrieve the Service Characteristics
+04:51:18             Trace  -------> Typing command to retrieve the Service Characteristics
+04:51:27             Trace  -------> Typing command to retrieve the booking
+04:51:35             Trace  -------> Typing command to retrieve the Seat numbers
+04:51:53             Trace  -------> Typing command to retrieve fare segment
+04:52:01             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:10             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:18             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:27             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:36             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:44             Trace  -------> Typing command to retrieve the Service Characteristics
+04:52:53             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:02             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:10             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:19             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:28             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:36             Trace  -------> Typing command to retrieve the Service Characteristics
+04:53:45             Trace  -------> Typing command to retrieve the booking
+04:53:54             Trace  -------> Typing command to retrieve the Seat numbers
+04:54:11             Trace  -------> Typing command to retrieve fare segment
+04:54:20             Trace  -------> Typing command to retrieve the Service Characteristics
+04:54:28             Trace  -------> Typing command to retrieve the Service Characteristics
+04:54:37             Trace  -------> Typing command to retrieve the Service Characteristics
+04:54:45             Trace  -------> Typing command to retrieve the Service Characteristics
+04:54:54             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:03             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:12             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:20             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:29             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:46             Trace  -------> Typing command to retrieve the Service Characteristics
+04:55:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:56:04             Trace  -------> Typing command to retrieve the booking
+04:56:12             Trace  -------> Typing command to retrieve the Seat numbers
+04:56:30             Trace  -------> Typing command to retrieve fare segment
+04:56:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:56:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:56:55             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:04             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:21             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:30             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:38             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:47             Trace  -------> Typing command to retrieve the Service Characteristics
+04:57:56             Trace  -------> Typing command to retrieve the Service Characteristics
+04:58:05             Trace  -------> Typing command to retrieve the Service Characteristics
+04:58:13             Trace  -------> Typing command to retrieve the Service Characteristics
+04:58:23             Trace  -------> Typing command to retrieve the passengers
